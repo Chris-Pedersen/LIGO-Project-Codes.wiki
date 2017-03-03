@@ -30,7 +30,8 @@ This can be understood better looking at the waveforms themselves:
 
 {{:cardiff:chris:noinc_lowmr.png?250}}{{:cardiff:chris:noinc_midmr.png?250}}{{:cardiff:chris:noinc_highmr.png?250}}
 {{:cardiff:chris:pi2inc_lowmr.png?250}}{{:cardiff:chris:pi2inc_midmr.png?250}}{{:cardiff:chris:pi2inc_highmr.png?250}}
-==== Inferences =====
+
+###Inferences
 Plotting a few histograms of the pycbc output file. From left to right, a broad sample across all iterations, then mid range around iteration ~5000, then the results from the final 50 iterations (9500-9999). The distribution seems significantly tighter for the last set of iterations.
 
 
