@@ -1,7 +1,7 @@
-==== Outline ====
+### Outline
 My project work focuses on parameter estimation of precessing systems, attempting to better understand degeneracies involved and to try and understand how well spin parameters can be constrained. I am doing this by examining the matches between waveforms for a range of parameters, and then using the pycbc inference code to more closely study the regimes where we have the most sensitivity to precessing systems, and those where we have the least.
 
-==== Basic Matches ====
+###Basic Matches
 These plots aren't terribly interesting but they look pretty. The colourbar indicates the match between two waveforms with parameters varying according to the axis. Y axis label is wrong on the first plot, should be 'change in mass2'. [[https://github.com/Plaetean/LIGO-Project-Codes/blob/master/Matching/paraLoop.py|Code generated in python.]]
 
 {{:cardiff:chris:mass.png?500| x label is wrong here, should just be 'Change in m2'}}
@@ -13,7 +13,7 @@ These matches focus on precessing systems. The following plots show the match be
 {{:cardiff:chris:spindegen_m15.png?400}}{{:cardiff:chris:spindegen_m25.png?400}}
 {{:cardiff:chris:spindegen_m35.png?400}}{{:cardiff:chris:spindegen_m45.png?400}}
 
-==== Match limits ====
+###Match limits
 From the previous matches it is clear that our ability to distinguish spins is dependent on (at least) the inclination and mass ratio. So the code was extended to loop over incrementally increasing spin values until the match between a precessing and non-precessing waveform dropped below a critical value (I've set this to 0.95 for now). The colour plot below shows these spin differences for a range of mass ratios and inclinations. For this plot, the spin on m2 is 0. [[https://github.com/Plaetean/LIGO-Project-Codes/blob/master/Matching/spinDegen.py| Data generated in python]]
 
 {{:cardiff:chris:spindegen.png?500}}
@@ -37,7 +37,7 @@ Plotting a few histograms of the pycbc output file. From left to right, a broad 
 {{:cardiff:chris:broadsample.png?250}}{{:cardiff:chris:5kit.png?250}}{{:cardiff:chris:lastits.png?250}}
 
 
-==== My immediate to do list =====
+###My immediate to do list
 Because if I write them in enough places maybe I'll do them.
 
 1. Find out why plot_posterior isn't working (poss just write my own)
