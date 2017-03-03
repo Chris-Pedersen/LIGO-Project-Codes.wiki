@@ -4,8 +4,8 @@ My project work focuses on parameter estimation of precessing systems, attemptin
 ###Basic Matches
 These plots aren't terribly interesting but they look pretty. The colourbar indicates the match between two waveforms with parameters varying according to the axis. Y axis label is wrong on the first plot, should be 'change in mass2'. [[https://github.com/Plaetean/LIGO-Project-Codes/blob/master/Matching/paraLoop.py|Code generated in python.]]
 
-![](http://i.imgur.com/a3N90KY.png = 25x25)
-![](http://i.imgur.com/0vAfvz0.png = 25x25)
+![](http://i.imgur.com/a3N90KY.png =25x25)
+![](http://i.imgur.com/0vAfvz0.png =25x25)
 
 ==== Spin determination ====
 These matches focus on precessing systems. The following plots show the match between systems with 0 in-plane spin and incrementally increasing spins for a range of inclinations and matches.[[https://github.com/Plaetean/LIGO-Project-Codes/blob/master/Matching/paraLoop.py|Code generated in python.]]
